@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "ko-KR"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title            : "Seo Yeonji / Portfolio"
+title            : "Seo Yeonji"
 title_separator  : "-"
 name             : &name "Seo Yeonji" 
-description      : &description "AI Agent & Vision Researcher | CS Student at Korea Univ." # <- 짧은 소개로 변경
+description      : &description "Undergraduate Researcher | LLM Agents, Memory & Retrieval" # <- 짧은 소개로 변경
 url              : "https://t2easure.github.io" 
 baseurl          : "" 
 repository       : "t2easure/t2easure.github.io"
