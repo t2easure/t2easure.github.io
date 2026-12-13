@@ -22,7 +22,6 @@ B.S. in Computer Science (In Progress)
 - Agent Memory & Experience Reuse
 - Knowledge & Skill Retrieval
 - Agent Evaluation
-- Retrieval
 
 ## Research Experience
 
