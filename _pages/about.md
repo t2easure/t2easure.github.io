@@ -4,75 +4,111 @@ title: "About Me"
 permalink: /
 author_profile: true
 ---
+---
 
-안녕하세요! **고려대학교 컴퓨터학과**에 재학 중인 서연지입니다. 
+안녕하세요. **고려대학교 컴퓨터학과**에 재학 중인 서연지입니다. 현재 Language & Intelligence Lab에서 학부 연구생으로 연구를 진행하고 있습니다.
 
-저는 단순한 API 활용을 넘어, 인공지능 모델의 근본적인 원리와 알고리즘을 깊이 탐구하는 연구를 지향합니다. LLM을 활용해 프로토타입을 빠르게 기획하고 구현하는 실행력을 갖추었으며, 이 과정에서 마주한 멀티 에이전트 시스템의 논리적 추론 한계와 할루시네이션 문제를 근본적으로 해결하고자 연구원의 길을 준비하고 있습니다. 
-
-어려운 수식이나 원인을 알 수 없는 병목현상을 마주하더라도 끝까지 파고드는 끈기를 가지고 있으며, 탄탄한 전공 지식과 프로그래밍 스킬을 바탕으로 신뢰할 수 있는 차세대 Agentic AI 아키텍처를 구축하는 데 기여하고 싶습니다.
+주요 연구 관심 분야는 LLM Agents, Agent Memory, Knowledge Retrieval입니다. 특히 에이전트가 과거의 실행 경험과 외부 지식을 효과적으로 활용하여 새로운 태스크를 수행하는 방법에 관심이 있습니다.
 
 ---
 
 ## Research Interests
-* **Agentic AI & Multi-Agent Systems:** 다중 에이전트 협력 메커니즘, 스스로 피드백을 통해 추론 경로를 최적화하는 고도화 아키텍처 연구
-* **LLM Reliability & Evaluation:** 복잡한 에이전트 시스템 아키텍처 단위의 신뢰성 검증, 안전한 파이프라인 및 평가 방법론 설계
-* **Vision-Language & Multimodal Learning:** 산업 데이터(RGB, 초분광 이미지 등) 융합 및 Grad-CAM 기반의 설명 가능한 AI(XAI)
+
+- **LLM Agents:** LLM 기반 에이전트의 태스크 수행, 지식 활용 및 추론 능력 향상
+- **Agent Memory & Experience Reuse:** 과거 실행 경험의 구조화, 검색 및 재사용
+- **Knowledge & Skill Retrieval:** 태스크 수행에 유용한 지식과 Skill의 검색 및 선택
+- **Agent Evaluation:** 에이전트의 성능 평가, 실패 사례 분석 및 Memory Utility 측정
+
+---
+
+## Research Experience
+
+### **Language & Intelligence Lab (LILAB), Korea University**
+
+Undergraduate Researcher | 2026.06 – Present
+
+- LLM Agent의 Skill Recommendation 및 Execution Record 활용 연구.
+- 과거 실행 경험을 기반으로 한 Agent Memory Extraction 및 Utility 분석.
+- 다양한 LLM과 Task를 대상으로 비교 실험 설계, 수행 및 결과 분석.
 
 ---
 
 ## Education
-* **고려대학교 (Korea University)** | 컴퓨터학과 학사 과정 (3학년 재학)
-  * **GPA:** 4.4 / 4.5
-  * **Language:** TOEIC 960
+
+### **Korea University (고려대학교)**
+
+B.S. in Computer Science (학사 과정 재학 중)
+
+- **GPA:** 4.4 / 4.5
+- **TOEIC:** 960
 
 ---
 
 ## Honors & Awards
-* **대상** | 고려대학교 제3회 정보대학 해커톤/데이터톤 InThon 데이터톤 부문 (2025)
-* **최우수상** | 고려대학교 2025학년도 2학기 개별연구 및 캡스톤디자인 경진대회 (2025)
-  * 과제명: MLOps를 이용한 분광 데이터 육류 품질 예측 모델 개발
+
+- **대상 (2025)** — 고려대학교 제3회 정보대학 해커톤/데이터톤 InThon 데이터톤 부문
+- **최우수상 (2025)** — 고려대학교 2025학년도 2학기 개별연구 및 캡스톤디자인 경진대회
+  - 과제명: MLOps를 이용한 분광 데이터 육류 품질 예측 모델 개발
 
 ---
 
-## Key Projects & Experience
+## International Experience
 
-### **DeepPlant 산학협력 프로젝트** | MLOps를 이용한 분광 데이터 육류 품질 예측 모델 개발
- (2025.5 - 2025.12)
-* **Role:** 비전 딥러닝 모델 설계, 데이터 파이프라인 통합 및 XAI 적용
-* **Tech Stack:** PyTorch, CNN (MSCNN), Grad-CAM, Hyperspectral Imaging, MLOps
-* **Description:**
-  * RGB 이미지와 초분광(Hyperspectral) 데이터를 채널 차원에서 결합한 육류 품질 예측 멀티모달 딥러닝 파이프라인 설계.
-  * 데이터 부족 한계를 극복하기 위해 최신 논문 분석을 바탕으로 맞춤형 CNN 아키텍처를 재설계하고 하이퍼파라미터 튜닝 진행.
-  * **Grad-CAM** 기법을 모델에 통합하여 판단 근거를 시각적으로 제시하는 **설명 가능한 AI(XAI)** 구조를 확보함으로써 모델 신뢰성 향상 시도.
-  * *관련 성과: 개별연구 및 캡스톤디자인 경진대회 최우수상 수상*
+### **2026 KU SV | 고려대학교 실리콘밸리 현장실습**
 
-### **Fresh-Link** | AI 에이전트 기반 B2B 식품 유통 플랫폼
- (2026.3 - 2026.5)
-* **Role:** 시스템 아키텍처 설계 및 다중 에이전트 워크플로우 기획
-* **Tech Stack:** Python, FastAPI, Next.js, LangGraph
-* **Description:**
-  * B2B 식자재 유통 도메인에서 다중 에이전트를 효율적으로 배치하여 수요 예측 및 물류 프로세스를 자동화하는 시스템 레벨 아키텍처 기획.
-  * 이론적 구조를 실제 서비스 워크플로우(FastAPI 백엔드 - Next.js 프론트엔드)로 연동하는 과정에서 발생하는 병목현상과 LLM API 할루시네이션 제어 알고리즘 고민.
+2026.07
 
-### **패션 트렌드 분석 Agentic AI 서비스 CRAI** | 데이터 중심 멀티 에이전트 플랫폼
- (2026.3 - 2026.6)
-* **Role:** 멀티 에이전트 구조 설계, 데이터 수집 파이프라인 및 시맨틱 검색 엔진 구현
-* **Tech Stack:** Python, LangChain, LangGraph, Vector Embedding, PlayWright
-* **Description:**
-  * 20대 여성 SPA 브랜드 및 인플루언서 데이터를 자율적으로 수집·분석하는 자율 에이전트 파이프라인 구축.
-  * 데이터 수집, 이미지 캡셔닝, 트렌드 분석, 리포트 생성 등 복잡한 전체 태스크를 역할별로 분리하여 상호작용하는 **Multi-Agent 시스템** 설계.
-  * 캡셔닝 결과를 벡터 임베딩하여 시맨틱 검색 엔진을 구축함으로써, 자연어 쿼리에 최적화된 최신 트렌드 리포트 자동 작성 기능 구현.
-  * 관련 멘토링을 NC AI로부터 받고 있는 프로젝트
- 
-### **Language & Intelligence Lab** | 학부 연구생
-(2026.6 -)
-* **Role:** LILAB 학부 연구생으로서 참여
-* **Description:**
-  * 관심 연구 분야 : Multimodal learning & AI Agent
+- Google, Meta 등 글로벌 IT 기업의 기술 개발 환경 및 산업 동향 탐방.
+- Stanford University, UC Berkeley 및 Berkeley SkyDeck을 통한 연구·창업 생태계 탐색.
+- 실리콘밸리 현업 개발자 및 고려대학교 졸업생과의 교류를 통한 AI 산업과 글로벌 커리어에 대한 이해 확장.
+
+---
+
+## Selected Projects
+
+### **DeepPlant | MLOps 기반 육류 품질 예측 모델 개발**
+
+2025.05 – 2025.12
+
+- **Role:** 딥러닝 모델 설계, 데이터 파이프라인 통합 및 XAI 적용
+- **Tech Stack:** Python, PyTorch, CNN, Hyperspectral Imaging, Grad-CAM, MLflow
+- RGB 이미지와 초분광 데이터를 활용한 육류 품질 예측 모델 개발.
+- 데이터 특성을 고려한 CNN 아키텍처 설계 및 모델 학습·평가.
+- Grad-CAM을 활용한 모델 예측 근거 시각화.
+- MLOps 기반 모델 학습 및 실험 관리 파이프라인 구축 참여.
+- 고려대학교 개별연구 및 캡스톤디자인 경진대회 최우수상 수상.
+
+[GitHub](https://github.com/t2easure/deeplant-project)
+
+### **CRAI | 패션 트렌드 분석 Agentic AI 서비스**
+
+2026.03 – 2026.06
+
+- **Role:** Multi-Agent Architecture 설계, 데이터 수집 및 Semantic Search 구현
+- **Tech Stack:** Python, LangChain, LangGraph, Vector Embedding, Playwright
+- 패션 브랜드 및 인플루언서 데이터 수집·분석 파이프라인 구축.
+- 데이터 수집, 이미지 캡셔닝, 트렌드 분석 및 리포트 생성을 위한 Multi-Agent Workflow 설계.
+- 이미지 캡셔닝 결과와 Vector Embedding을 활용한 Semantic Search 구현.
+- NC AI 멘토링 참여.
+
+### **Fresh-Link | AI Agent 기반 B2B 식품 유통 플랫폼**
+
+2026.03 – 2026.05
+
+- **Role:** 시스템 아키텍처 설계 및 Multi-Agent Workflow 기획
+- **Tech Stack:** Python, FastAPI, Next.js, LangGraph
+- B2B 식품 유통 도메인의 수요 예측 및 물류 프로세스 자동화를 위한 Agent Workflow 설계.
+- FastAPI 백엔드와 Next.js 프론트엔드를 연계한 서비스 구조 기획.
 
 ---
 
 ## Extracurricular Activities
+
+- **컴퓨터학과 제1대 미르 학생회 집행위원장 (2025)**
+  - 학생회 조직 운영, 행사 기획 및 부서 간 협업 관리.
+- **정보대학 제8대 CANVAS 학생회 문화기획국원 (2024)**
+  - 정보대학 문화 행사 및 학생 프로그램 기획·운영.
+
 * **정보대학 제8대 CANVAS 학생회 문화기획국원** (2024)
   * 단과대학 차원의 다양한 문화 행사 및 프로그램을 주도적으로 기획·운영하며, 다채로운 배경을 가진 구성원들과의 매끄러운 소통 및 협업 프로세스 경험.
 * **컴퓨터학과 제1대 미르 학생회 집행위원장** (2025)
