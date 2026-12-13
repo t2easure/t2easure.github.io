@@ -50,24 +50,33 @@ July 2026
 
 ## Selected Projects
 
-**DeepPlant – Meat Quality Prediction with Hyperspectral Imaging**
+### **CRAI – Agentic AI for Fashion Trend Analysis**
+
+March 2026 – June 2026
+
+- Multi-Agent Architecture, CLIP Embedding, RRF-based Hybrid Retrieval, Trend Clustering
+- [GitHub Repository](https://github.com/t2easure/261RCOSE45700)
+
+### **GLP-1 Peptide Generation and Latent Space Analysis**
+
+April 2026 - June 2026
+
+- Variational Autoencoders, Conditional Generation, Molecular Representation Learning, Latent Space Analysis
+- [GitHub Repository](https://github.com/t2easure/20261R0136COSE362)
+
+### **DeepPlant – Meat Quality Prediction with Hyperspectral Imaging**
 
 May 2025 – December 2025
 
 - Deep Learning, Hyperspectral Imaging, Grad-CAM, MLOps
 - [GitHub Repository](https://github.com/t2easure/deeplant-project)
 
-**CRAI – Agentic AI for Fashion Trend Analysis**
-
-March 2026 – June 2026
-
-- Multi-Agent Systems, Semantic Search, Data Collection Pipeline
-
-**Fresh-Link – AI Agent-based B2B Food Distribution Platform**
+### **Fresh-Link – AI Agent-based B2B Food Distribution Platform**
 
 March 2026 – May 2026
 
-- Agent Workflow Design, System Architecture
+- Multi-Agent Architecture, Agent Orchestration, Tool Integration, Scenario-based Evaluation
+- [GitHub Repository](https://github.com/Leeshin214/NEXT_Agri)
 
 ## Technical Skills
 
