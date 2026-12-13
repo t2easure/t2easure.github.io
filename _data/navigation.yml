@@ -17,5 +17,8 @@ main:
   - title: "Projects"
     url: /#selected-projects
 
+  - title: "Teaching"
+    url: /teaching/
+
   - title: "CV"
     url: /cv/
