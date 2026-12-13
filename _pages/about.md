@@ -66,6 +66,32 @@ B.S. in Computer Science (학사 과정 재학 중)
 
 ## Selected Projects
 
+### **CRAI | 패션 트렌드 분석 Agentic AI 서비스**
+
+2026.03 – 2026.06
+
+- **Role:** Multi-Agent Architecture 설계, 데이터 수집 및 Hybrid Retrieval 구현
+- **Tech Stack:** Python, LangGraph, CLIP, pgvector, FastAPI, Next.js, Playwright, AWS EC2
+- 패션 브랜드 및 인플루언서 이미지 수집·분석 파이프라인 구축.
+- CLIP 기반 Multimodal Embedding 및 RRF(Reciprocal Rank Fusion)를 활용한 Hybrid Retrieval 구현.
+- K-means 기반 패션 트렌드 클러스터링 및 분석.
+- LangGraph 기반 Multi-Agent Workflow를 통한 트렌드 리포트 자동 생성.
+- NC AI 멘토링 참여.
+
+[GitHub](https://github.com/t2easure/261RCOSE45700)
+
+### **GLP-1 Peptide Generation | VAE 기반 펩타이드 생성 및 Latent Space 분석**
+
+2026.06
+
+- **Tech Stack:** Python, PyTorch, VAE, Conditional VAE, SELFIES, RDKit, AlphaFold2
+- GLP-1 계열 펩타이드의 화학 구조와 Amino Acid Sequence를 활용한 Representation Learning.
+- SMILES VAE 및 Receptor Condition 기반 Sequence cVAE 생성 모델 실험.
+- Latent Space Visualization, Interpolation 및 Bridge Mapping을 통한 Representation 분석.
+- AlphaFold2 기반 생성 Sequence의 구조적 타당성 검토.
+
+[GitHub](https://github.com/t2easure/20261R0136COSE362)
+
 ### **DeepPlant | MLOps 기반 육류 품질 예측 모델 개발**
 
 2025.05 – 2025.12
@@ -80,25 +106,19 @@ B.S. in Computer Science (학사 과정 재학 중)
 
 [GitHub](https://github.com/t2easure/deeplant-project)
 
-### **CRAI | 패션 트렌드 분석 Agentic AI 서비스**
-
-2026.03 – 2026.06
-
-- **Role:** Multi-Agent Architecture 설계, 데이터 수집 및 Semantic Search 구현
-- **Tech Stack:** Python, LangChain, LangGraph, Vector Embedding, Playwright
-- 패션 브랜드 및 인플루언서 데이터 수집·분석 파이프라인 구축.
-- 데이터 수집, 이미지 캡셔닝, 트렌드 분석 및 리포트 생성을 위한 Multi-Agent Workflow 설계.
-- 이미지 캡셔닝 결과와 Vector Embedding을 활용한 Semantic Search 구현.
-- NC AI 멘토링 참여.
-
 ### **Fresh-Link | AI Agent 기반 B2B 식품 유통 플랫폼**
 
 2026.03 – 2026.05
 
-- **Role:** 시스템 아키텍처 설계 및 Multi-Agent Workflow 기획
-- **Tech Stack:** Python, FastAPI, Next.js, LangGraph
-- B2B 식품 유통 도메인의 수요 예측 및 물류 프로세스 자동화를 위한 Agent Workflow 설계.
-- FastAPI 백엔드와 Next.js 프론트엔드를 연계한 서비스 구조 기획.
+- **Role:** Multi-Agent Architecture 설계 및 Agent Orchestrator 구현
+- **Tech Stack:** Python, FastAPI, Next.js, PostgreSQL, Supabase, OpenAI API
+- B2B 식품 유통 업무 자동화를 위한 Agent Workflow 설계.
+- Agent Orchestrator 및 Validator Node 구현.
+- 사용자 요청에 따른 도구 호출 및 System Prompt 개선.
+- 거래처, 주문, 견적, 채팅 등 서비스 기능과 AI Agent 연동.
+- 사용자 시나리오 기반 기능 검증 및 오류 분석.
+
+[GitHub](https://github.com/Leeshin214/NEXT_Agri)
 
 ---
 
