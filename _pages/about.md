@@ -120,6 +120,19 @@ B.S. in Computer Science (학사 과정 재학 중)
 
 [GitHub](https://github.com/Leeshin214/NEXT_Agri)
 
+### **Iterleaf | AI 기반 개인화 학습 워크스페이스**
+
+2026.12 – Present
+
+- **Tech Stack:** TypeScript, Next.js, React, Tailwind CSS, Zustand, Codex, Claude Code
+- 시험 일정, 강의 자료, 학습 기록 및 AI 학습 지원 기능을 통합한 학습 워크스페이스 개발.
+- 실제 학습 속도와 시험 일정, 가용 시간을 고려한 Adaptive Scheduling Algorithm 구현.
+- 강의 자료 기반 질의응답, 출처 페이지 연결 및 학습 노트 자동 생성 기능 구현.
+- 학습 기록과 오답을 활용한 개인화 복습 및 퀴즈 기능 구현.
+- macOS 설치 및 자동 업데이트 환경 구축, GitHub Actions 기반 테스트·배포 자동화.
+
+[GitHub](https://github.com/t2easure/Iterleaf) | [Live Demo](https://t2easure.github.io/Iterleaf/)
+
 ---
 
 ## Extracurricular Activities
