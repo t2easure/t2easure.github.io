@@ -78,6 +78,13 @@ March 2026 – May 2026
 - Multi-Agent Architecture, Agent Orchestration, Tool Integration, Scenario-based Evaluation
 - [GitHub Repository](https://github.com/Leeshin214/NEXT_Agri)
 
+### **Iterleaf – AI-powered Personalized Learning Workspace**
+
+December 2026 – Present
+
+- Adaptive Scheduling, Document-grounded QA, Personalized Review, AI Integration, CI/CD
+- [GitHub Repository](https://github.com/t2easure/Iterleaf) | [Live Demo](https://t2easure.github.io/Iterleaf/)
+
 ## Technical Skills
 
 - **Programming:** Python, C, SQL
