@@ -57,6 +57,13 @@ March 2026 – June 2026
 - Multi-Agent Architecture, CLIP Embedding, RRF-based Hybrid Retrieval, Trend Clustering
 - [GitHub Repository](https://github.com/t2easure/261RCOSE45700)
 
+### **Iterleaf – AI-powered Personalized Learning Workspace**
+
+December 2026 – Present
+
+- Adaptive Scheduling, Document-grounded QA, Personalized Review, AI Integration, CI/CD
+- [GitHub Repository](https://github.com/t2easure/Iterleaf) | [Live Demo](https://t2easure.github.io/Iterleaf/)
+
 ### **GLP-1 Peptide Generation and Latent Space Analysis**
 
 April 2026 - June 2026
@@ -77,13 +84,6 @@ March 2026 – May 2026
 
 - Multi-Agent Architecture, Agent Orchestration, Tool Integration, Scenario-based Evaluation
 - [GitHub Repository](https://github.com/Leeshin214/NEXT_Agri)
-
-### **Iterleaf – AI-powered Personalized Learning Workspace**
-
-December 2026 – Present
-
-- Adaptive Scheduling, Document-grounded QA, Personalized Review, AI Integration, CI/CD
-- [GitHub Repository](https://github.com/t2easure/Iterleaf) | [Live Demo](https://t2easure.github.io/Iterleaf/)
 
 ## Technical Skills
 
